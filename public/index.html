@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WeatherNow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <h1>WeatherNow</h1>
+      <div class="controls">
+        <input id="search" placeholder="Search city or ZIP" />
+        <button id="btnSearch">Search</button>
+        <button id="btnGeo">Use my location</button>
+      </div>
+    </header>
+
+    <section id="weather" class="weather hidden">
+      <div class="left">
+        <img id="icon" alt="weather icon">
+        <div id="mainTemp" class="temp">--°</div>
+        <div id="desc" class="desc">--</div>
+      </div>
+      <div class="right">
+        <div id="location" class="location">--</div>
+        <div class="details">
+          <div>Feels: <span id="feels">--</span></div>
+          <div>Humidity: <span id="humidity">--</span></div>
+          <div>Wind: <span id="wind">--</span></div>
+          <div>Sunrise: <span id="sunrise">--</span></div>
+          <div>Sunset: <span id="sunset">--</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">Data from OpenWeatherMap · <span id="updated">--</span></footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
